@@ -1,0 +1,29 @@
+:root {
+  --color-colossus: #11133c;
+  --color-off-white: #f9ead4;
+  --color-black: #030504;
+  --color-white: #ffffff;
+  --color-boris-oransj: #f9a86f;
+  --color-collins-gra: #f2f2f2;
+  --color-off-white-pale: #fcf8f3;
+  --color-network-green: #79fe9d;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body {
+  background: var(--color-off-white-pale);
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,134 @@
+dialog.modal-backdrop {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 100%;
+  max-height: 100%;
+  overflow: visible;
+}
+
+dialog.modal-backdrop::backdrop {
+  background: rgba(17, 19, 60, 0.55);
+}
+
+.modal {
+  background: var(--color-off-white-pale);
+  border: 2px solid var(--color-colossus);
+  padding: 32px 28px 24px;
+  width: min(360px, 90vw);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: var(--color-colossus);
+  font-weight: 700;
+  line-height: 1;
+  padding: 2px 4px;
+}
+
+.modal-close:hover {
+  opacity: 0.6;
+}
+
+.modal-icon {
+  font-size: 32px;
+  color: var(--color-colossus);
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-colossus);
+  text-align: center;
+}
+
+.modal-body {
+  font-size: 15px;
+  color: var(--color-black);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.modal-input {
+  width: 100%;
+  border: 2px solid var(--color-colossus);
+  background: var(--color-white);
+  padding: 10px 14px;
+  font-size: 20px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--color-colossus);
+  outline: none;
+}
+
+.modal-input--error {
+  border-color: #eb1d4b;
+  color: #eb1d4b;
+}
+
+.modal-input:focus {
+  border-color: var(--color-cloak-bla, #0617bf);
+}
+
+.modal-error {
+  font-size: 13px;
+  color: #eb1d4b;
+  font-weight: 600;
+  margin-top: -4px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.modal-btn {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  letter-spacing: 0.02em;
+}
+
+.modal-btn:disabled {
+  opacity: 0.4;
+  cursor: wait;
+}
+
+.modal-btn--primary {
+  background: var(--color-colossus);
+  color: var(--color-white);
+}
+
+.modal-btn--primary:hover:not(:disabled) {
+  background: var(--color-cloak-bla, #0617bf);
+}
+
+.modal-btn--secondary {
+  background: none;
+  border: 2px solid var(--color-colossus);
+  color: var(--color-colossus);
+}
+
+.modal-btn--secondary:hover:not(:disabled) {
+  background: var(--color-collins-gra);
+}

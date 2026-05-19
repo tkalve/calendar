@@ -1,0 +1,40 @@
+.cheat-toast {
+  position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-colossus);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  z-index: 3000;
+  animation: toast-in 0.2s ease;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.cheat-toast__label {
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0.7;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.cheat-toast__code {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}

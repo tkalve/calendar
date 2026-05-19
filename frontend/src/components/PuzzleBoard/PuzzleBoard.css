@@ -1,0 +1,19 @@
+.puzzle-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+}
+
+.cell-text {
+  font-size: 26px;
+  font-weight: 700;
+  fill: var(--color-black);
+  font-family: "Inter", sans-serif;
+  pointer-events: none;
+  letter-spacing: -0.02em;
+}
+
+.cell-text.target {
+  fill: var(--color-black);
+}

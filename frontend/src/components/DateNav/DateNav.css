@@ -1,0 +1,103 @@
+.date-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+  color: var(--color-black);
+  font-size: 16px;
+}
+
+.date-center {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.date-center .date-label {
+  margin-right: 1.5rem;
+}
+
+.date-label {
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--color-black);
+}
+
+.nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  color: var(--color-colossus);
+  padding: 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.5;
+  transition: opacity 0.15s;
+}
+
+.nav-btn:hover:not(:disabled) {
+  opacity: 1;
+}
+
+.nav-btn:disabled {
+  opacity: 0.2;
+  cursor: wait;
+}
+
+.icon-btn {
+  font-size: 18px;
+}
+
+.solve-icon-btn {
+  font-size: 20px;
+  color: var(--color-colossus);
+  opacity: 0.5;
+  transition: opacity 0.15s;
+  padding: 0 2px;
+}
+
+.solve-icon-btn:hover:not(:disabled) {
+  opacity: 1;
+}
+
+.solve-icon-btn:disabled {
+  opacity: 0.25;
+  cursor: wait;
+}
+
+.solve-icon-btn--solved {
+  opacity: 1;
+  color: var(--color-network-green);
+  cursor: default;
+  filter: drop-shadow(0 0 6px #1a9e45) drop-shadow(0 0 3px #0d6e2f);
+}
+
+[data-tooltip] {
+  position: relative;
+}
+
+[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-boris-oransj);
+  color: var(--color-colossus);
+  font-size: 13px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  white-space: nowrap;
+  padding: 6px 12px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+[data-tooltip]:hover::after {
+  opacity: 1;
+}
